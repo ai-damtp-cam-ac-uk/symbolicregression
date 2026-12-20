@@ -2,6 +2,7 @@ var DOC_VERSIONS = [
   "dev",
   "stable",
   "v2",
+  "v2.8",
   "v2.8.0",
   "v2.7",
   "v2.7.2",
